@@ -1,0 +1,121 @@
+DO NOT CHANGE THE FORMAT -- DO NOT CREATE A NEW txt file
+
+Q5.1 (the ERD) and Q6.3 (a)(b) (the diagrams) are drawn in your GitLab wiki in the real assessment.
+
+=== Question 1.1 ===
+#Answer below
+
+=== Question 1.2 ===
+#Answer below
+
+=== Question 1.3.1 ===
+#Answer below
+
+=== Question 1.3.2 ===
+#Answer below
+
+=== Question 1.3.3 ===
+#Answer below
+
+=== Question 2.2.1 ===
+#Answer below
+
+=== Question 2.2.2 ===
+#Answer below
+
+=== Question 2.2.3 ===
+#Answer below
+
+=== Question 3.1 ===
+#Answer below
+
+=== Question 3.2 ===
+#Answer below
+
+=== Question 3.3 ===
+#Answer below
+
+=== Question 3.4 (a) what you changed and why ===
+#Answer below
+
+=== Question 3.4 (b) your two tests and your commit order ===
+#Answer below
+
+=== Question 4.1.1 ===
+#Answer below
+
+=== Question 4.1.2 ===
+#Answer below
+
+=== Question 4.2 ===
+#Answer below
+
+=== Question 4.3 ===
+#Answer below
+
+=== Question 4.4.1 ===
+#Answer below
+
+=== Question 4.4.2 ===
+#Answer below
+
+=== Question 4.4.3 ===
+#Answer below
+
+=== Question 5.1 (tables, PKs, FKs, many-to-many) ===
+#Answer below
+
+=== Question 5.2 (stretch rule) ===
+#Answer below
+
+=== Question 5.3 (a) ===
+#Answer below
+
+=== Question 5.3 (b) ===
+#Answer below
+
+=== Question 5.3 (c) ===
+#Answer below
+
+=== Question 5.3 (d) ===
+#Answer below
+
+=== Question 5.3 (e) ===
+#Answer below
+
+=== Question 5.3 (f) ===
+#Answer below
+
+=== Question 6.1 ===
+#Answer below
+
+=== Question 6.2 ===
+#Answer below
+
+=== Question 6.3 (c) ===
+#Answer below
+
+=== Question 7.1.2 ===
+#Answer below
+
+=== Question 7.2.1 ===
+#Answer below
+
+=== Question 7.2.2 ===
+#Answer below
+
+=== Question 7.2.3 ===
+#Answer below
+
+=== Question 7.2.4 ===
+#Answer below
+
+=== Question 7.3.1 ===
+#Answer below
+
+=== Question 7.3.2 ===
+#Answer below
+
+=== Question 7.3.3 ===
+#Answer below
+
